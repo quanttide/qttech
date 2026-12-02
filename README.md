@@ -1,6 +1,6 @@
 # qttech
 
-量潮科技前端仓库，承载量潮官网（quanttide.com）。
+量潮科技前端仓库，承载量潮科技站（tech.quanttide.com）。
 
 ## Create React App
 
